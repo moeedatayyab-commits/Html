@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Array</title>
+</head>
+<h1>array methods</h1>
+<body>
+  <script>
+    let fruits = ["Apple", "Banana", "Mango", "Orange", "Grapes"];
+    console.log(fruits);
+
+    fruits.push("Pineapple");
+    console.log(fruits);
+
+    let removedFruit = fruits.pop();
+    console.log(removedFruit);
+    console.log(fruits);
+
+    fruits.shift();
+    console.log(fruits);
+
+    fruits.unshift("Strawberry", "Kiwi");
+    console.log(fruits);
+
+    let slicedFruits = fruits.slice(1, 4);
+    console.log(slicedFruits);
+    console.log(fruits);
+
+    fruits.splice(2, 2, "Peach", "Watermelon");
+    console.log( fruits);
+
+    let orangeIndex = fruits.indexOf("Orange");
+    console.log(orangeIndex);
+
+    let Mango = fruits.includes("Mango");
+    console.log(Mango);
+
+    fruits.reverse();
+    console.log(fruits);
+  </script>
+</body>
+</html>
